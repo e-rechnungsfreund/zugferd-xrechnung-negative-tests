@@ -1,0 +1,1023 @@
+{
+  "index_version": 1,
+  "validation_config": {
+    "kosit_configuration": "xrechnung-3.0.2-validator-configuration-2026-08-31",
+    "mustang": "2.26.0",
+    "facturx_rules": "Factur-X 1.09.2 / ZUGFeRD 2.5"
+  },
+  "rule_page_base_url": "https://www.e-rechnungsfreund.de",
+  "base_files": [
+    {
+      "file": "valid/xrechnung-cii.xml",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII"
+    }
+  ],
+  "files": [
+    {
+      "file": "cii/BR-06.xml",
+      "rule_id": "BR-06",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Name des Verkäufers (BT-27) entfernt.",
+        "en": "Seller name (BT-27) removed."
+      },
+      "expected_message": "[BR-06]-An Invoice shall contain the Seller name (BT-27).",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-06/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-06/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-07.xml",
+      "rule_id": "BR-07",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Name des Käufers (BT-44) entfernt.",
+        "en": "Buyer name (BT-44) removed."
+      },
+      "expected_message": "[BR-07]-An Invoice shall contain the Buyer name (BT-44).",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-07/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-07/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-30.xml",
+      "rule_id": "BR-30",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Ende des Positionszeitraums (BT-135) vor dessen Beginn (BT-134).",
+        "en": "Line period end date (BT-135) before its start date (BT-134)."
+      },
+      "expected_message": "[BR-30]-If both Invoice line period start date (BT-134) and Invoice line period end date (BT-135) are given then the Invoice line period end date (BT-135) shall be later or equal to the Invoice line period start date (BT-134).",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-30/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-30/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-62.xml",
+      "rule_id": "BR-62",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Schema der elektronischen Adresse des Verkäufers (BT-34-1) entfernt.",
+        "en": "Scheme identifier of the seller electronic address (BT-34-1) removed."
+      },
+      "expected_message": "[BR-62]-The Seller electronic address (BT-34) shall have a Scheme identifier.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-62/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-62/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-63.xml",
+      "rule_id": "BR-63",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Schema der elektronischen Adresse des Käufers (BT-49-1) entfernt.",
+        "en": "Scheme identifier of the buyer electronic address (BT-49-1) removed."
+      },
+      "expected_message": "[BR-63]-The Buyer electronic address (BT-49) shall have a Scheme identifier.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-63/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-63/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CL-14.xml",
+      "rule_id": "BR-CL-14",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Ländercode des Käufers (BT-55) XX, kein ISO-3166-Code.",
+        "en": "Buyer country code (BT-55) XX, not an ISO 3166 code."
+      },
+      "expected_message": "[BR-CL-14]-Country codes in an invoice MUST be coded using ISO code list 3166-1",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-cl-14/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-cl-14/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CL-16.xml",
+      "rule_id": "BR-CL-16",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Code des Zahlungsmittels (BT-81) 999, nicht in UNTDID 4461.",
+        "en": "Payment means type code (BT-81) 999, not in UNTDID 4461."
+      },
+      "expected_message": "[BR-CL-16]-Payment means in an invoice MUST be coded using UNTDID 4461 code list",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-cl-16/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-cl-16/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CL-23.xml",
+      "rule_id": "BR-CL-23",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Einheit (BT-130, BT-150) Q99, nicht in UN/ECE Rec. 20/21.",
+        "en": "Unit of measure (BT-130, BT-150) Q99, not in UN/ECE Rec. 20/21."
+      },
+      "expected_message": "[BR-CL-23]-Unit code MUST be coded according to the UN/ECE Recommendation 20 with Rec 21 extension",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-cl-23/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-cl-23/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CL-25.xml",
+      "rule_id": "BR-CL-25",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Schema der elektronischen Adresse des Käufers (BT-49-1) XX, nicht in der EAS-Codeliste.",
+        "en": "Scheme of the buyer electronic address (BT-49-1) XX, not in the EAS code list."
+      },
+      "expected_message": "[BR-CL-25]-Endpoint identifier scheme identifier MUST belong to the CEF EAS code list",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-cl-25/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-cl-25/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CO-09.xml",
+      "rule_id": "BR-CO-09",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Umsatzsteuer-ID des Verkäufers (BT-31) ohne Länderpräfix.",
+        "en": "Seller VAT identifier (BT-31) without country prefix."
+      },
+      "expected_message": "[BR-CO-09]-The Seller VAT identifier (BT-31), the Seller tax representative VAT identifier (BT-63) and the Buyer VAT identifier (BT-48) shall have a prefix in accordance with ISO code ISO 3166-1 alpha-2 by which the country of issue may be identified. Nevertheless, Greece may use the prefix ‘EL’.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-co-09/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-co-09/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CO-14.xml",
+      "rule_id": "BR-CO-14",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Umsatzsteuer-Gesamtbetrag (BT-110) passt nicht zur Summe der Aufschlüsselung (BT-117); Brutto- und Zahlbetrag folgerichtig angepasst.",
+        "en": "Invoice total VAT amount (BT-110) does not match the sum of the VAT breakdown (BT-117); gross and payable amounts adjusted consistently."
+      },
+      "expected_message": "[BR-CO-14]-Invoice total VAT amount (BT-110) = Σ VAT category tax amount (BT-117).",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-co-14/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-co-14/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CO-15.xml",
+      "rule_id": "BR-CO-15",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Bruttobetrag (BT-112) ist nicht Nettobetrag plus Umsatzsteuer; Zahlbetrag folgerichtig angepasst.",
+        "en": "Invoice total with VAT (BT-112) is not net total plus VAT; amount due adjusted consistently."
+      },
+      "expected_message": "[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice total amount without VAT (BT-109) + Invoice total VAT amount (BT-110).",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-co-15/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-co-15/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-CO-16.xml",
+      "rule_id": "BR-CO-16",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Zahlbetrag (BT-115) ist nicht Bruttobetrag minus Vorauszahlung.",
+        "en": "Amount due for payment (BT-115) is not total with VAT minus paid amount."
+      },
+      "expected_message": "[BR-CO-16]-Amount due for payment (BT-115) = Invoice total amount with VAT (BT-112) -Paid amount (BT-113) +Rounding amount (BT-114).",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "EN 16931 (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-co-16/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-co-16/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-1.xml",
+      "rule_id": "BR-DE-1",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Zahlungsanweisungen (BG-16) entfernt.",
+        "en": "Payment instructions (BG-16) removed."
+      },
+      "expected_message": "[BR-DE-1] Eine Rechnung (INVOICE) muss Angaben zu \"PAYMENT INSTRUCTIONS\" (BG-16) enthalten.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-1/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-1/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-10.xml",
+      "rule_id": "BR-DE-10",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Ort der Lieferanschrift (BT-77) entfernt.",
+        "en": "Deliver to city (BT-77) removed."
+      },
+      "expected_message": "[BR-DE-10] Das Element \"Deliver to city\" (BT-77) muss übermittelt werden, wenn die Gruppe \"DELIVER TO ADDRESS\" (BG-15) übermittelt wird.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-10/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-10/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-11.xml",
+      "rule_id": "BR-DE-11",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Postleitzahl der Lieferanschrift (BT-78) entfernt.",
+        "en": "Deliver to post code (BT-78) removed."
+      },
+      "expected_message": "[BR-DE-11] Das Element \"Deliver to post code\" (BT-78) muss übermittelt werden, wenn die Gruppe \"DELIVER TO ADDRESS\" (BG-15) übermittelt wird.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-11/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-11/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-15.xml",
+      "rule_id": "BR-DE-15",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Käuferreferenz/Leitweg-ID (BT-10) entfernt.",
+        "en": "Buyer reference (BT-10) removed."
+      },
+      "expected_message": "[BR-DE-15] Das Element \"Buyer reference\" (BT-10) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-15/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-15/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-17.xml",
+      "rule_id": "BR-DE-17",
+      "severity": "warning",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Rechnungsart (BT-3) auf 383 (Belastungsanzeige) gesetzt.",
+        "en": "Invoice type code (BT-3) set to 383 (debit note)."
+      },
+      "expected_message": "[BR-DE-17] Mit dem Element \"Invoice type code\" (BT-3) sollen ausschließlich folgende Codes aus der Codeliste UNTDID 1001 übermittelt werden: 326 (Partial invoice), 380 (Commercial invoice), 384 (Corrected invoice), 389 (Self-billed invoice) und 381 (Credit note),875 (Partial construction invoice), 876 (Partial final construction invoice), 877 (Final construction invoice).",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-17/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-17/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-18.xml",
+      "rule_id": "BR-DE-18",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Skonto-Angabe in den Zahlungsbedingungen (BT-20) mit BASIS= statt BASISBETRAG=.",
+        "en": "Cash discount line in payment terms (BT-20) uses BASIS= instead of BASISBETRAG=."
+      },
+      "expected_message": "[BR-DE-18] Skonto Zeilen in rsm:CrossIndustryInvoice muessen diesem regulärem Ausdruck entsprechen: (^|\\r?\\n)#(SKONTO)#TAGE=([0-9]+#PROZENT=[0-9]+\\.[0-9]{2})(#BASISBETRAG=-?[0-9]+\\.[0-9]{2})?#$. Die Informationen zur Gewährung von Skonto müssen wie folgt im Element \"Payment terms\" (BT-20) übermittelt werden: Anzugeben ist im ersten Segment \"SKONTO\", im zweiten \"TAGE=n\", im dritten \"PROZENT=n\". Prozentzahlen sind ohne Vorzeichen sowie mit Punkt getrennt von zwei Nachkommastellen anzugeben. Liegt dem zu berechnenden Betrag nicht BT-115, \"fälliger Betrag\" zugrunde, sondern nur ein Teil des fälligen Betrags der Rechnung, ist der Grundwert zur Berechnung von Skonto als viertes Segment \"BASISBETRAG=n\" gemäß dem semantischen Datentypen Amount anzugeben. Jeder Eintrag beginnt mit einer #, die Segmente sind mit einer # getrennt und eine Zeile schließt mit einer # ab. Am Ende einer vollständigen Skontoangabe muss ein XML-konformer Zeilenumbruch folgen. Alle Angaben zur Gewährung von Skonto müssen in Großbuchstaben gemacht werden. Zusätzliches Whitespace (Leerzeichen, Tabulatoren oder Zeilenumbrüche) ist nicht zulässig. Andere Zeichen oder Texte als in den oberen Vorgaben genannt sind nicht zulässig.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-18/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-18/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-19.xml",
+      "rule_id": "BR-DE-19",
+      "severity": "warning",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Prüfziffer der IBAN (BT-84) verfälscht.",
+        "en": "Check digits of the IBAN (BT-84) made invalid."
+      },
+      "expected_message": "[BR-DE-19] \"Payment account identifier\" (BT-84) soll eine korrekte IBAN enthalten, wenn in \"Payment means type code\" (BT-81) mit dem Code 58 SEPA als Zahlungsmittel gefordert wird.",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-19/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-19/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-2.xml",
+      "rule_id": "BR-DE-2",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Kontakt des Verkäufers (BG-6) entfernt.",
+        "en": "Seller contact (BG-6) removed."
+      },
+      "expected_message": "[BR-DE-2] Die Gruppe \"SELLER CONTACT\" (BG-6) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-2/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-2/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-20.xml",
+      "rule_id": "BR-DE-20",
+      "severity": "warning",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "SEPA-Lastschrift (Code 59) mit falscher Prüfziffer in der IBAN des Käufers (BT-91).",
+        "en": "SEPA direct debit (code 59) with invalid check digits in the debited IBAN (BT-91)."
+      },
+      "expected_message": "[BR-DE-20] \"Debited account identifier\" (BT-91) soll eine korrekte IBAN enthalten, wenn in \"Payment means type code\" (BT-81) mit dem Code 59 SEPA als Zahlungsmittel gefordert wird.",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-20/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-20/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-23-b.xml",
+      "rule_id": "BR-DE-23-b",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Überweisung (Code 58) zusätzlich mit Kartenangaben (BG-18).",
+        "en": "Credit transfer (code 58) with additional payment card information (BG-18)."
+      },
+      "expected_message": "[BR-DE-23-b] Wenn BT-81 \"Payment means type code\" einen Schlüssel für Überweisungen enthält (30, 58), dürfen BG-18 und BG-19 nicht übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-23-b/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-23-b/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-24-a.xml",
+      "rule_id": "BR-DE-24-a",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Kartenzahlung (Code 54) ohne Kartenangaben (BG-18).",
+        "en": "Card payment (code 54) without payment card information (BG-18)."
+      },
+      "expected_message": "[BR-DE-24-a] Wenn BT-81 \"Payment means type code\" einen Schlüssel für Kartenzahlungen enthält (48, 54, 55), muss genau BG-18 \"PAYMENT CARD INFORMATION\" übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-24-a/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-24-a/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-24-b.xml",
+      "rule_id": "BR-DE-24-b",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Kartenzahlung (Code 54) mit Kartenangaben, aber zusätzlich mit Überweisungskonto (BG-17).",
+        "en": "Card payment (code 54) with card information but also a credit transfer account (BG-17)."
+      },
+      "expected_message": "[BR-DE-24-b] Wenn BT-81 \"Payment means type code\" einen Schlüssel für Kartenzahlungen enthält (48, 54, 55), dürfen BG-17 und BG-19 nicht übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-24-b/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-24-b/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-25-b.xml",
+      "rule_id": "BR-DE-25-b",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Vollständige Lastschrift (Code 59), zusätzlich mit Überweisungskonto (BG-17).",
+        "en": "Complete direct debit (code 59) that also contains a credit transfer account (BG-17)."
+      },
+      "expected_message": "[BR-DE-25-b] Wenn BT-81 \"Payment means type code\" einen Schlüssel für Lastschriften enthält (59), dürfen BG-17 und BG-18 nicht übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-25-b/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-25-b/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-26.xml",
+      "rule_id": "BR-DE-26",
+      "severity": "warning",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Rechnungsart (BT-3) auf 384 (Rechnungskorrektur) gesetzt, ohne Bezug auf die Vorrechnung (BG-3).",
+        "en": "Invoice type code (BT-3) set to 384 (corrected invoice) without a preceding invoice reference (BG-3)."
+      },
+      "expected_message": "[BR-DE-26] Wenn im Element Invoice type code (BT-3) der Code 384 (Corrected invoice) übergeben wird, soll PRECEDING INVOICE REFERENCE BG-3 mind. einmal vorhanden sein.",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-26/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-26/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-27.xml",
+      "rule_id": "BR-DE-27",
+      "severity": "warning",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Telefonnummer des Verkäuferkontakts (BT-42) mit nur zwei Ziffern.",
+        "en": "Seller contact telephone number (BT-42) with only two digits."
+      },
+      "expected_message": "[BR-DE-27] In BT-42 sollen mindestens drei Ziffern enthalten sein.",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-27/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-27/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-28.xml",
+      "rule_id": "BR-DE-28",
+      "severity": "warning",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "E-Mail-Adresse des Verkäuferkontakts (BT-43) ohne @-Zeichen.",
+        "en": "Seller contact email address (BT-43) without an @ sign."
+      },
+      "expected_message": "[BR-DE-28] In BT-43 soll genau ein @-Zeichen enthalten sein, welches nicht von einem Leerzeichen, einem Punkt, aber mindestens zwei Zeichen auf beiden Seiten flankiert werden soll. Ein Punkt sollte nicht am Anfang oder am Ende stehen.",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-28/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-28/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-3.xml",
+      "rule_id": "BR-DE-3",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Ort des Verkäufers (BT-37) entfernt.",
+        "en": "Seller city (BT-37) removed."
+      },
+      "expected_message": "[BR-DE-3] Das Element \"Seller city\" (BT-37) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-3/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-3/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-30.xml",
+      "rule_id": "BR-DE-30",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Lastschrift (Code 59) ohne Gläubiger-Identifikationsnummer (BT-90).",
+        "en": "Direct debit (code 59) without bank assigned creditor identifier (BT-90)."
+      },
+      "expected_message": "[BR-DE-30] Wenn \"DIRECT DEBIT\" BG-19 vorhanden ist, dann muss \"Bank assigned creditor identifier\" BT-90 übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-30/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-30/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-4.xml",
+      "rule_id": "BR-DE-4",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Postleitzahl des Verkäufers (BT-38) entfernt.",
+        "en": "Seller post code (BT-38) removed."
+      },
+      "expected_message": "[BR-DE-4] Das Element \"Seller post code\" (BT-38) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-4/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-4/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-5.xml",
+      "rule_id": "BR-DE-5",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Kontaktstelle des Verkäufers (BT-41) entfernt.",
+        "en": "Seller contact point (BT-41) removed."
+      },
+      "expected_message": "[BR-DE-5] Das Element \"Seller contact point\" (BT-41) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-5/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-5/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-8.xml",
+      "rule_id": "BR-DE-8",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Ort des Käufers (BT-52) entfernt.",
+        "en": "Buyer city (BT-52) removed."
+      },
+      "expected_message": "[BR-DE-8] Das Element \"Buyer city\" (BT-52) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-8/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-8/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-DE-9.xml",
+      "rule_id": "BR-DE-9",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Postleitzahl des Käufers (BT-53) entfernt.",
+        "en": "Buyer post code (BT-53) removed."
+      },
+      "expected_message": "[BR-DE-9] Das Element \"Buyer post code\" (BT-53) muss übermittelt werden.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-de-9/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-de-9/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-TMP-2.xml",
+      "rule_id": "BR-TMP-2",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Anlage (BG-24) mit Ortsangabe (BT-124), die keine absolute URL ist.",
+        "en": "Attachment (BG-24) with an external document location (BT-124) that is not an absolute URL."
+      },
+      "expected_message": "[BR-TMP-2] BT-124 \"External document location\" muss eine absolute URL mit gültigem Schema enthalten.",
+      "reported_by": [
+        "kosit"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-tmp-2/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-tmp-2/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/BR-TMP-3.xml",
+      "rule_id": "BR-TMP-3",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Basismenge des Bruttopreises (BT-149) weicht von der des Nettopreises ab.",
+        "en": "Base quantity of the gross price (BT-149) differs from that of the net price."
+      },
+      "expected_message": "[BR-TMP-3] Wenn BT-149 (Item price base quantity) sowohl in GrossPriceProductTradePrice als auch in NetPriceProductTradePrice vorhanden ist, müssen die Werte identisch sein. Wenn BT-150 (unit of measure code) auf dem NetPrice-Pfad vorhanden ist, muss es auch auf dem GrossPrice-Pfad vorhanden und identisch sein.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/br-tmp-3/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/br-tmp-3/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R001.xml",
+      "rule_id": "PEPPOL-EN16931-R001",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Prozesskennung (BT-23) entfernt.",
+        "en": "Business process type (BT-23) removed."
+      },
+      "expected_message": "[PEPPOL-EN16931-R001]-Business process MUST be provided.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r001/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r001/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R008.xml",
+      "rule_id": "PEPPOL-EN16931-R008",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Leere Bemerkung (BT-22) eingefügt.",
+        "en": "Empty invoice note (BT-22) added."
+      },
+      "expected_message": "[PEPPOL-EN16931-R008]-Document MUST not contain empty elements.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r008/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r008/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R010.xml",
+      "rule_id": "PEPPOL-EN16931-R010",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Elektronische Adresse des Käufers (BT-49) entfernt.",
+        "en": "Buyer electronic address (BT-49) removed."
+      },
+      "expected_message": "[PEPPOL-EN16931-R010]-Buyer electronic address MUST be provided",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r010/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r010/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R020.xml",
+      "rule_id": "PEPPOL-EN16931-R020",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Elektronische Adresse des Verkäufers (BT-34) entfernt.",
+        "en": "Seller electronic address (BT-34) removed."
+      },
+      "expected_message": "[PEPPOL-EN16931-R020]-Seller electronic address MUST be provided",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r020/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r020/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R046.xml",
+      "rule_id": "PEPPOL-EN16931-R046",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Bruttopreis (BT-148) höher als der Nettopreis, ohne Rabatt (BT-147).",
+        "en": "Item gross price (BT-148) higher than the net price without a price discount (BT-147)."
+      },
+      "expected_message": "[PEPPOL-EN16931-R046]-Item net price MUST equal (Gross price - Allowance amount) when gross price is provided.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r046/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r046/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R101.xml",
+      "rule_id": "PEPPOL-EN16931-R101",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Positionsbezogene Objektkennung (BT-128) mit Typ 916 statt 130.",
+        "en": "Invoice line object identifier (BT-128) with type 916 instead of 130."
+      },
+      "expected_message": "[PEPPOL-EN16931-R101]-Element Additional referenced document can only be used for Invoice line object.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r101/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r101/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R110.xml",
+      "rule_id": "PEPPOL-EN16931-R110",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Beginn des Positionszeitraums (BT-134) vor dem Rechnungszeitraum.",
+        "en": "Line period start (BT-134) before the invoice period."
+      },
+      "expected_message": "[PEPPOL-EN16931-R110]-Start date of line period MUST be within invoice period.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r110/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r110/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R111.xml",
+      "rule_id": "PEPPOL-EN16931-R111",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Ende des Positionszeitraums (BT-135) nach dem Rechnungszeitraum.",
+        "en": "Line period end (BT-135) after the invoice period."
+      },
+      "expected_message": "[PEPPOL-EN16931-R111]-End date of line period MUST be within invoice period.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r111/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r111/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    },
+    {
+      "file": "cii/PEPPOL-EN16931-R121.xml",
+      "rule_id": "PEPPOL-EN16931-R121",
+      "severity": "error",
+      "format": "XRechnung 3.0 (UN/CEFACT CII)",
+      "syntax": "CII",
+      "base_file": "valid/xrechnung-cii.xml",
+      "change": {
+        "de": "Basismenge des Preises (BT-149) 0.",
+        "en": "Item price base quantity (BT-149) is 0."
+      },
+      "expected_message": "[PEPPOL-EN16931-R121]-Base quantity MUST be a positive number above zero.",
+      "reported_by": [
+        "kosit",
+        "mustang"
+      ],
+      "rules_version": "XRechnung (CII): xrechnung-3.0.2-validator-configuration-2026-08-31",
+      "rule_page": {
+        "de": "https://www.e-rechnungsfreund.de/de/pruefregeln/peppol-en16931-r121/?mtm_campaign=entwickler-negativtestdateien",
+        "en": "https://www.e-rechnungsfreund.de/en/validation-rules/peppol-en16931-r121/?mtm_campaign=entwickler-negativtestdateien"
+      }
+    }
+  ]
+}
