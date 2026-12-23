@@ -1,0 +1,50 @@
+# Live test of the GitHub Action e-rechnungsfreund/validate-e-invoice-action with files of this collection:
+# the valid base invoice must pass, the invoice that violates BR-DE-15 must fail with exactly one error.
+# Started by hand only (Actions > Action live test > Run workflow), before each new version of the action.
+# Needs a test key (prefix erf_test_) as repository secret E_INVOICE_API_KEY.
+name: Action live test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  valid:
+    name: Valid invoice passes
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: e-rechnungsfreund/validate-e-invoice-action@main
+        with:
+          files: valid/xrechnung-cii.xml
+          api-key: ${{ secrets.E_INVOICE_API_KEY }}
+          fail-on: warning
+
+  invalid:
+    name: Invalid invoice fails
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: validate
+        continue-on-error: true
+        uses: e-rechnungsfreund/validate-e-invoice-action@main
+        with:
+          files: cii/BR-DE-15.xml
+          api-key: ${{ secrets.E_INVOICE_API_KEY }}
+      # The counts tell a real finding apart from other failures, e.g. a missing key or an unreachable API.
+      - name: Check that the action failed because of the finding
+        env:
+          OUTCOME: ${{ steps.validate.outcome }}
+          FILES: ${{ steps.validate.outputs.files }}
+          INVALID: ${{ steps.validate.outputs.invalid }}
+          ERRORS: ${{ steps.validate.outputs.errors }}
+        run: |
+          echo "outcome=$OUTCOME files=$FILES invalid=$INVALID errors=$ERRORS"
+          test "$OUTCOME" = failure
+          test "$FILES" = 1
+          test "$INVALID" = 1
+          test "$ERRORS" = 1
